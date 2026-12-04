@@ -32,6 +32,7 @@ The interval or the stepping to send the data is set by the configuartion.
 ### **WORK IN PROGRESS**
 - (copilot) Adapter requires node.js >= 22 now
 * (Bannsaenger) updated dependencies and issues from repository checker
+* (@GermanBluefox) The used UDP port is reported to js-controller 8, which warns when a port is used twice. Before, js-controller 8 listed it as a TCP port
 
 ### 0.1.5 (2025-10-24)
 * (Bannsaenger) updated dependencies and issues from repository checker
