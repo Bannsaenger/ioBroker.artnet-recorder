@@ -138,6 +138,7 @@
     "readme": "https://github.com/Bannsaenger/ioBroker.artnet-recorder/blob/master/README.md",
     "loglevel": "info",
     "mode": "daemon",
+    "declareUsedResources": true,
     "type": "lighting",
     "tier": 3,
     "compact": true,
