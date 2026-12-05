@@ -14,6 +14,7 @@ const utils = require('@iobroker/adapter-core');
 const fs = require('node:fs');
 const udp = require('node:dgram');
 const lineByLine = require('n-readlines');
+const { registerUsedResource } = require('./lib/usedResources');
 
 //const { TIMEOUT } = require('node:dns');
 //const { setTimeout } = require('node:timers');
@@ -171,6 +172,11 @@ class ArtnetRecorder extends utils.Adapter {
             this.server.setBroadcast(true);
             // Set the connection indicator after server goes for listening
             this.setState('info.connection', true, true);
+            registerUsedResource(
+                this,
+                'udpPort',
+                this.config.bind ? { port: addr.port, bind: this.config.bind } : { port: addr.port },
+            ).catch(() => {});
         } catch (err) {
             this.errorHandler(err, 'onServerListening');
         }
