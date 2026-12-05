@@ -1,4 +1,7 @@
 # Older changes
+## 0.1.1 (2025-01-21)
+* (Bannsaenger) removed script build on deploy
+
 ## 0.1.0 (2025-01-21)
 * (Bannsaenger) updated dependencies, scripts, eslint 9
 * (Bannsaenger) tested with node v22.13.0

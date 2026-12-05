@@ -29,7 +29,7 @@ The interval or the stepping to send the data is set by the configuartion.
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.1.6 (2026-12-05)
 - (copilot) Adapter requires node.js >= 22 now
 * (Bannsaenger) updated dependencies and issues from repository checker
 * (@GermanBluefox) The used UDP port is reported to js-controller 8, which warns when a port is used twice. Before, js-controller 8 listed it as a TCP port
@@ -46,9 +46,6 @@ The interval or the stepping to send the data is set by the configuartion.
 
 ### 0.1.2 (2025-02-25)
 * (Bannsaenger) updated admin dependency
-
-### 0.1.1 (2025-01-21)
-* (Bannsaenger) removed script build on deploy
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

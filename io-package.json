@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "artnet-recorder",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "news": {
+      "0.1.6": {
+        "en": "Adapter requires node.js >= 22 now\nupdated dependencies and issues from repository checker\nThe used UDP port is reported to js-controller 8, which warns when a port is used twice. Before, js-controller 8 listed it as a TCP port",
+        "de": "Adapter benötigt jetzt node.js >= 22\nRepository-Checker hat Abhängigkeiten und Probleme aktualisiert\nJS-Controller 8 meldet den UDP-Port, der warnt, wenn er zweimal benutzt wird. Vorher gab JS-Controller 8 ihn als TCP-Port",
+        "ru": "Теперь для адаптера требуется файл node.js >= 22\nобновленные зависимости и проблемы с помощью средства проверки репозитория\nОб используемом порте UDP сообщается в js-controller 8, который предупреждает, если порт используется дважды. Ранее js-controller 8 указывал его как TCP-порт",
+        "pt": "O adaptador exige node.js >= 2\ndependências e problemas atualizados do Repository Checker\nA porta UDP usada é relatada ao js-controller 8, que avisa quando usada duas vezes. Antes, o js-controller 8 a listava como TCP",
+        "nl": "Voor de adapter is nu node.js >= 22 nodig\nbijgewerkte afhankelijkheden en problemen van de repository checker\nDe gebruikte UDP-poort wordt gerapporteerd aan js-controller 8, die waarschuwt wanneer een poort twee keer wordt gebruikt. Vroeger vermeldde js-controller 8 het als een TCP-poort",
+        "fr": "Adapter nécessite node.js >= 22\ndépendances et problèmes mis à jour avec Repository Checker\nLe port UDP utilisé est signalé à js-controller 8, qui avertit en cas de double port. Avant, JS-Controller 8 l'indiquait comme port TCP",
+        "it": "Adapter richiede node.js =2 ora\ndipendenze e problemi aggiornati da Repository Checker\nLa porta UDP usata viene segnalata a js-controller 8, che avvisa due volte. Prima, js-controller 8 la indicava come porta TCP",
+        "es": "El adaptador necesita node.js >= 22 ahora\nactualizó las dependencias y temas de Repository Checker\nEl puerto UDP utilizado se envía al js-controller 8, que avisa cuando un puerto se usa dos veces. Antes, js-controller 8 lo ponía como puerto TCP",
+        "pl": "Adapter wymaga teraz node.js >= 22\nzaktualizowane zależności i problemy z kontrolera repozytorium\nUżywany port UDP jest zgłaszany do js-controller 8, który ostrzega, gdy port jest używany dwukrotnie. Wcześniej js-controller 8 wymienił go jako port TCP",
+        "uk": "Адаптер вимагає node.js >= 22 зараз\nоновлені залежності та проблеми з перевірки сховища\nВикористовуваний порт UDP повідомляється js-контролеру 8, який попереджає, коли порт використовується двічі. Раніше js-контролер 8 перераховував його як порт TCP",
+        "zh-cn": "适配器现在需要 node.js >= 22\n更新了仓库检查器中的依赖关系和问题\n使用的 UDP 端口会报告给 js-controller 8，当一个端口被使用两次时，它会发出警告。以前，js-controller 8 将其列为 TCP 端口"
+      },
       "0.1.5": {
         "en": "updated dependencies and issues from repository checker\nmigrate to NPM Trusted Publishing",
         "de": "aktualisierte abhängigkeiten und probleme von repository checker\nmigrate to NPM Trusted Publishing",
@@ -80,19 +93,6 @@
         "pl": "zależności aktualizacji\nuruchomić scenariusz\njson-config",
         "uk": "оновлені залежності\nперейти до запуску сценарію\nперейти до json-config",
         "zh-cn": "二. 最新依赖\n新闻稿\n即将到来"
-      },
-      "0.0.3": {
-        "en": "fixed comments from code review",
-        "de": "Kommentare aus der Codeüberprüfung behoben",
-        "ru": "исправлены комментарии из проверки кода",
-        "pt": "comentários corrigidos da revisão de código",
-        "nl": "opgeloste opmerkingen van codebeoordeling",
-        "fr": "commentaires corrigés lors de la révision du code",
-        "it": "commenti corretti dalla revisione del codice",
-        "es": "comentarios fijos de la revisión del código",
-        "pl": "naprawiono komentarze z przeglądu kodu",
-        "uk": "виправлені коментарі під час перевірки коду",
-        "zh-cn": "修正了代码审查的评论"
       }
     },
     "titleLang": {
